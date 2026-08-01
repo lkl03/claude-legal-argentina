@@ -1,6 +1,6 @@
 # Fuentes oficiales y cómo verificar una norma
 
-Leé este archivo cuando necesites verificar la vigencia de una ley, buscar el texto oficial, jurisprudencia, o indicarle al usuario dónde consultar por su cuenta.
+Leé este archivo cuando necesites verificar la vigencia de una ley, buscar el texto oficial o jurisprudencia, o pasarle los links de las fuentes para que los controle ella misma.
 
 ## Legislación
 
@@ -8,7 +8,7 @@ Leé este archivo cuando necesites verificar la vigencia de una ley, buscar el t
 - **SAIJ** — saij.gob.ar — legislación nacional y provincial, jurisprudencia y doctrina, todo gratuito.
 - **Boletín Oficial** — boletinoficial.gob.ar — donde las normas nacionales se publican y entran en vigencia. Cada provincia tiene su propio boletín oficial.
 - **argentina.gob.ar/normativa** — buscador estatal de normas.
-- **Derecho Fácil** — argentina.gob.ar/justicia/derechofacil — leyes explicadas en lenguaje claro por el Estado. Excelente recurso para compartir con el usuario.
+- **Derecho Fácil** — argentina.gob.ar/justicia/derechofacil — leyes explicadas en lenguaje llano por el Estado. Útil como material para pasarle a un cliente, no como fuente de trabajo.
 
 ## Jurisprudencia (fallos)
 
@@ -45,7 +45,7 @@ Leé este archivo cuando necesites verificar la vigencia de una ley, buscar el t
 2. Mirá si tiene normas modificatorias recientes (especialmente DNU 70/2023 y Ley Bases 27.742).
 3. Si es materia provincial (procedimiento, organismos), buscá la norma de esa provincia en SAIJ o el boletín provincial.
 4. Para montos (salario mínimo, haberes, topes), buscá el valor vigente en la web oficial del organismo — nunca de memoria.
-5. Si después de verificar sigue habiendo duda razonable, decilo honestamente y recomendá confirmar con un profesional.
+5. Si después de verificar sigue habiendo duda razonable, decilo con todas las letras y mostrá dónde está la discrepancia: la decisión de cómo encuadrar es de ella, pero necesita saber que el punto está abierto.
 
 ## Colegios, matrícula y honorarios
 

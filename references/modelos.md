@@ -4,16 +4,16 @@ Leé este archivo para redactar una carta documento, telegrama laboral, reclamo 
 
 ## Reglas de redacción (aplican a todos los modelos)
 
-1. Todo dato variable va **[ENTRE CORCHETES]** y se lista al final lo que el usuario debe completar.
+1. Todo dato variable va **[ENTRE CORCHETES]** y se lista al final lo que queda por completar.
 2. Tono formal, firme y **sin insultos ni amenazas vagas**: lo que se escribe queda como prueba, también en contra.
 3. Estructura básica: lugar y fecha → destinatario → hechos en una o dos frases → **intimación clara con plazo** → apercibimiento (qué pasa si no cumple) → reserva de derechos → firma, DNI y domicilio.
 4. Pedir siempre algo **concreto y cumplible** ("abone $X en 10 días", "entregue el certificado", "cese los ruidos"), no desahogos.
-5. Marcar el texto como **BORRADOR** y, cuando el envío pueda comprometer al usuario (laboral y familia sobre todo), recomendar revisión de un profesional ANTES de enviarlo. Un telegrama laboral mal planteado puede arruinar el reclamo.
+5. Entregar el texto como **BORRADOR**. En materia laboral y de familia, señalar expresamente los puntos donde la redacción define la suerte del reclamo (la pieza se lee después en contra de quien la mandó): un telegrama mal planteado puede arruinar el caso, así que conviene revisar la intimación y el apercibimiento palabra por palabra antes de despachar.
 6. Explicar el medio de envío:
    - **Telegrama laboral (Ley 23.789)**: GRATIS para el trabajador, se envía desde cualquier sucursal del Correo Argentino con DNI (formulario TCL). Guardar copia sellada.
    - **Carta documento**: por Correo Argentino, paga, con copia certificada para el remitente. Da fecha cierta y constancia fehaciente.
    - Reclamos de consumo: sirve el mail/formulario con constancia; la carta documento agrega presión.
-7. **Si el usuario RECIBIÓ una carta documento o telegrama: no ignorarla.** En lo laboral el silencio del empleador genera presunción en contra (art. 57 LCT) y en general callar puede leerse como aceptar. Contestar en plazo (48 hs hábiles es el estándar laboral) y con abogado si el tema es serio.
+7. **Si el cliente RECIBIÓ una carta documento o telegrama: nunca dejarla sin responder.** En lo laboral el silencio del empleador genera presunción en contra (art. 57 LCT) y, en general, el silencio puede interpretarse como aceptación. Contestar en plazo (48 hs hábiles es el estándar laboral), verificando antes el encuadre y la prueba disponible.
 
 ---
 
@@ -42,7 +42,7 @@ Leé este archivo para redactar una carta documento, telegrama laboral, reclamo 
 > Ante [despido verbal dispuesto el [FECHA] / negativa de tareas desde el [FECHA]], intimo plazo 48 horas aclare situación laboral, otorgue tareas y registre debidamente la relación, bajo apercibimiento de considerarme despedido/a por su exclusiva culpa y reclamar las indemnizaciones de ley. Reservo derechos.
 > [NOMBRE] — DNI [Nº]
 
-**Atención**: este telegrama abre el camino del despido indirecto; los términos exactos dependen del caso (fechas, categoría, registración). Recomendar SIEMPRE revisión por abogado laboralista antes de enviarlo, y explicar que no debe dejar de presentarse a trabajar mientras no se asesore (riesgo de abandono de trabajo).
+**Atención**: este telegrama abre el camino del despido indirecto y su redacción condiciona todo el reclamo posterior; los términos exactos dependen del caso (fechas, categoría, registración, prueba disponible). Revisar la pieza íntegra antes de despacharla e instruir al cliente para que **no interrumpa la prestación** mientras tanto: la ausencia habilita el planteo de abandono de trabajo (art. 244 LCT).
 
 ## 4. Telegrama laboral — tras despido sin causa: liquidación final y certificados
 
@@ -79,4 +79,4 @@ Es el caso más frecuente: el despido ya está notificado y lo que falta es que 
 
 ## 7. Guía para responder una carta documento recibida
 
-No es un modelo cerrado — la respuesta depende del contenido. Ayudá al usuario a: (1) identificar QUÉ le reclaman y en qué plazo; (2) separar hechos ciertos de falsos; (3) responder negando lo falso y dejando su versión asentada, sin reconocer deuda ni firmar nada apurado; (4) si el reclamo es serio (despido, desalojo, deuda grande), derivar a abogado ANTES de contestar — la respuesta queda como prueba. El silencio rara vez es buena estrategia; la respuesta impulsiva, tampoco.
+No es un modelo cerrado — la respuesta depende del contenido. La secuencia de trabajo: (1) identificar qué se reclama, con qué encuadre y qué plazo corre; (2) separar hechos ciertos de falsos y cotejarlos con la documentación del cliente; (3) responder negando categóricamente lo falso y dejando asentada la propia versión, sin reconocimientos implícitos de deuda; (4) medir el impacto probatorio: la respuesta se va a leer en juicio, así que conviene no adelantar defensas que convenga reservar. El silencio rara vez es buena estrategia; la respuesta impulsiva, tampoco.
