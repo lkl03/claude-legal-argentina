@@ -69,7 +69,44 @@ Misma lógica, distinto interlocutor y distintas fórmulas:
 
 - Encabezado con identificación completa del contribuyente o administrado (**CUIT**), el número de expediente o de la orden de intervención, y el acto que se responde con su fecha de notificación.
 - Tratamiento institucional ("Señor Juez Administrativo", "Sr. Director"), no "V.S.".
-- **Descargo a la vista del art. 17 de la Ley 11.683**: contestar cada cargo del fisco por separado, ofrecer toda la prueba en esa oportunidad (la limitación probatoria posterior es un riesgo real) y plantear desde el inicio las nulidades y el caso federal.
+- **Representación**: ante ARCA no alcanza con invocar el carácter de letrada — hay que acreditar la representación por poder o por la autorización electrónica que el contribuyente otorga en el servicio correspondiente. Verificá cómo está acreditada y **por qué servicio se presenta el escrito** antes de darlo por listo: un descargo impecable presentado por la vía equivocada no ingresa.
+### Descargo a la vista del art. 17 de la Ley 11.683
+
+Es el escrito tributario más frecuente. Estructura que funciona:
+
+```
+Ref.: Orden de Intervención N° [___] / Expediente N° [___]
+      Vista conferida el [FECHA DE NOTIFICACIÓN] — [IMPUESTO] — Períodos [___]
+
+Señor Juez Administrativo:
+
+[NOMBRE], en representación de [CONTRIBUYENTE], CUIT [___], conforme
+[poder / autorización electrónica] que se acompaña, constituyendo domicilio
+en [___], me presento y digo:
+
+I.   OBJETO — contesta la vista en tiempo y forma, ofrece prueba.
+II.  ADMISIBILIDAD TEMPORAL — fecha de notificación y cómputo del plazo.
+III. NULIDADES (si las hay) — planteadas en la primera oportunidad, so riesgo
+     de convalidación: falta de fundamentación, defectos de la orden de
+     intervención, indeterminación de los cargos.
+IV.  CONTESTACIÓN DE LOS CARGOS — uno por uno, en el mismo orden y con la misma
+     numeración que usó el fisco. No agrupar: cada cargo, su respuesta y su prueba.
+V.   IMPROCEDENCIA DEL AJUSTE — el fondo: encuadre normativo, prueba documental
+     y contable, cálculo alternativo si se discute el quantum.
+VI.  SUMARIO / MULTA (si la vista lo instruyó) — atacar el elemento subjetivo:
+     ausencia de dolo (art. 46), error excusable, y subsidiariamente el encuadre
+     en el art. 45 en lugar del 46, y la graduación.
+VII. PRESCRIPCIÓN (si algún período está alcanzado).
+VIII.PRUEBA — TODA la que se tenga: documental, pericial contable, informativa.
+IX.  RESERVA DEL CASO FEDERAL.
+X.   PETITORIO — tener por contestada la vista, por ofrecida la prueba, disponer
+     su producción y, oportunamente, dejar sin efecto los ajustes y archivar
+     las actuaciones.
+```
+
+Tres reglas de oro: **ofrecer toda la prueba en esta oportunidad** (después la posibilidad de incorporarla se restringe severamente), **plantear las nulidades ahora** o darlas por consentidas, y **no dejar sin contestar el sumario** si vino junto con la vista.
+
+### Otros escritos administrativos
 - **Recurso del art. 76**: identificar la resolución, decir expresamente **cuál de las dos vías se elige** (reconsideración o apelación ante el TFN) porque la opción es excluyente, y fundar. Ver `tributario.md`.
 - Reglas de forma propias de cada organismo (presentación por sistema, firma digital, tamaño de archivos): verificarlas antes de presentar.
 

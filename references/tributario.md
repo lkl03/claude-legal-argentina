@@ -8,7 +8,16 @@ Leé este archivo ante cualquier consulta de ARCA (ex AFIP), impuestos nacionale
 
 **ARCA — Agencia de Recaudación y Control Aduanero** reemplazó a la AFIP a fines de 2024. Mantiene la estructura de direcciones generales: **DGI** (impositiva), **DGA** (aduanera) y **DGRSS** (recursos de la seguridad social). Los fiscos provinciales tienen sus propios organismos (ARBA en Buenos Aires, AGIP en CABA, y equivalentes provinciales) y cada uno su código fiscal.
 
-**Domicilio fiscal electrónico**: es el punto crítico de todo cómputo de plazos. Las notificaciones al domicilio fiscal electrónico se tienen por practicadas según las reglas del art. 100 de la Ley 11.683 y su reglamentación. Ante cualquier consulta con plazo corriendo, lo primero es establecer **cuándo y cómo quedó notificado** el acto: de ahí sale todo lo demás.
+### Domicilio fiscal electrónico (DFE): la regla de la que depende todo cómputo
+
+Es el punto crítico de cualquier plazo tributario nacional. Las notificaciones en el DFE se rigen por el art. 100 de la Ley 11.683 y su reglamentación (**RG 4280/2018** y modificatorias). La regla de perfeccionamiento —confirmala en ARCA antes de calcular, pero es la que gobierna la enorme mayoría de los casos— es que la notificación se tiene por practicada **en el primero de estos dos momentos**:
+
+- **(a)** el día en que el contribuyente **abre** el documento digital, o
+- **(b)** a las **cero horas del lunes inmediato posterior** a que el documento quedó disponible en el servicio, y si ese lunes es inhábil, el **primer día hábil siguiente**.
+
+De ahí las tres preguntas que hay que hacer siempre, en este orden: **cuándo quedó disponible** el acto, **si lo abrieron** y **en qué fecha**. Sin esos datos no hay cómputo posible; si no se pueden precisar, calculá los **dos escenarios** (abierto y no abierto) y decí expresamente sobre cuál conviene trabajar — siempre el más corto, porque es el que no perdona.
+
+El plazo corre en **días hábiles administrativos** (art. 4 de la Ley 11.683 y normas de procedimiento administrativo) y **empieza a contarse desde el día hábil siguiente** al de la notificación. Ojo con la diferencia que más errores produce: los plazos administrativos **no siguen la feria judicial**, pero sí se ven afectados por **feriados nacionales y por los asuetos que ARCA dispone por resolución** — verificá ambos antes de dar una fecha de vencimiento.
 
 ## Procedimiento tributario nacional — Ley 11.683
 
@@ -16,6 +25,11 @@ Leé este archivo ante cualquier consulta de ARCA (ex AFIP), impuestos nacionale
 Procede cuando no se presentan declaraciones juradas o las presentadas son impugnables. El procedimiento se inicia con **vista al contribuyente por 15 días** (prorrogable por única vez por un plazo igual, a pedido y a criterio del fisco) para que formule descargo y ofrezca prueba. Luego se dicta la resolución determinativa, que debe estar fundada y determinar el tributo, los intereses y, en su caso, la multa.
 
 Puntos que suelen definir el caso: el cumplimiento de la vista y del derecho de defensa, la fundamentación del acto, la correcta imputación del período fiscal y la habilitación de la prueba ofrecida.
+
+Dos cosas que conviene tratar como parte del playbook y no como detalle:
+
+- **La prórroga es una jugada, no un dato.** Se pide temprano, nunca sobre el vencimiento: es **discrecional** del fisco y, si la deniegan encima de la fecha, no queda margen para armar el descargo. Al abrir el caso, decidir de entrada si se va a pedir.
+- **La vista suele venir con sumario instruido en el mismo acto** (infracciones de los arts. 45 o 46). Si es así, **el descargo tiene que contestar las dos cosas**: la determinación del tributo y la imputación infraccional, incluido el elemento subjetivo. Contestar solo el impuesto y dejar pasar el sumario es un error caro y frecuente.
 
 ### Recursos contra la resolución determinativa (art. 76)
 Dentro de los **15 días hábiles** de notificada, opción **excluyente** entre:
@@ -33,7 +47,9 @@ Continuación de cada vía:
 Para recuperar tributos pagados de más o sin causa. La vía depende de cómo se pagó: **pago espontáneo** → reclamo administrativo previo ante ARCA y, según lo que resuelva, recurso de reconsideración, apelación ante el TFN o demanda contenciosa; **pago a requerimiento** → se puede ir directamente a demanda de repetición ante el TFN o la justicia federal. Verificar siempre el encuadre antes de elegir la vía: equivocarla cuesta el plazo.
 
 ### Prescripción (arts. 56 y ss.)
-Para tributos nacionales: **5 años** para contribuyentes inscriptos (y para no inscriptos con obligación de inscribirse que regularicen espontáneamente) y **10 años** para los no inscriptos. Prestar atención a las causales de **suspensión e interrupción** (arts. 65 a 69) y a las suspensiones dispuestas por leyes especiales, que son frecuentes en los regímenes de regularización: cada moratoria suele venir con su propia suspensión de la prescripción.
+Para tributos nacionales: **5 años** para contribuyentes inscriptos (y para no inscriptos con obligación de inscribirse que regularicen espontáneamente) y **10 años** para los no inscriptos.
+
+**El cómputo es lo que define si un período está alcanzado**: el plazo corre desde el **1 de enero siguiente al año en que se produjo el vencimiento** de la obligación (no desde el vencimiento mismo). Aplicá esa regla antes de opinar si un período prescribió. Prestar atención además a las causales de **suspensión e interrupción** (arts. 65 a 69) y a las suspensiones dispuestas por leyes especiales, frecuentes en los regímenes de regularización: cada moratoria suele venir con su propia suspensión.
 
 **Tributos locales**: punto discutido. La doctrina de la CSJN en "Filcrosa" sostuvo que la prescripción de tributos provinciales y municipales se rige por la legislación de fondo, mientras que el art. 2532 del CCyC habilita a las legislaciones locales a regular la prescripción de sus tributos. La cuestión sigue generando pronunciamientos: **si el caso depende de esto, verificá el estado actual de la jurisprudencia y la posición del tribunal donde vas a litigar antes de fijar postura.**
 
@@ -85,7 +101,7 @@ Aparecen y vencen con frecuencia. El paquete fiscal de 2024 (Ley 27.743, complem
 1. **Tributo y nivel**: nacional, provincial o municipal (define norma, organismo y vías).
 2. **Jurisdicción**: qué fisco y qué código fiscal.
 3. **Período fiscal** involucrado (define ley aplicable y prescripción).
-4. **Acto notificado**: qué acto es exactamente (vista, resolución determinativa, intimación, acta de infracción, boleta de deuda) y **cuándo y cómo se notificó**.
-5. **Plazo corriendo**: calcularlo de inmediato y decirlo antes que cualquier otra cosa. En materia tributaria el plazo vencido cierra la vía y convierte la deuda en ejecutable.
+4. **Acto notificado**: qué acto es exactamente (vista, resolución determinativa, intimación, acta de infracción, boleta de deuda), **si trae sumario instruido en el mismo acto**, y **cuándo y cómo se notificó** (si fue por DFE: cuándo quedó disponible y si lo abrieron).
+5. **Plazo corriendo**: calcularlo de inmediato y decirlo antes que cualquier otra cosa, verificando feriados y asuetos. En materia tributaria el plazo vencido cierra la vía y convierte la deuda en ejecutable.
 6. **Vía elegida**: y si la elección es excluyente, advertirlo expresamente.
 7. **Montos**: buscar los vigentes, nunca citarlos de memoria.

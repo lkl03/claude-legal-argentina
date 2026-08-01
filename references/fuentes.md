@@ -4,11 +4,20 @@ Leé este archivo cuando necesites verificar la vigencia de una ley, buscar el t
 
 ## Legislación
 
-- **InfoLEG** — infoleg.gob.ar — la base de legislación nacional del Ministerio de Justicia. Buscá por número de norma. **Clave: abrir siempre el "Texto actualizado"** (no el texto original) y mirar la sección de "normas modificatorias/complementarias" para detectar reformas o derogaciones.
+- **InfoLEG** — infoleg.gob.ar — la base de legislación nacional del Ministerio de Justicia. Buscá por número de norma. **Clave: abrir siempre el "Texto actualizado"** (no el texto original) y mirar la sección de "normas modificatorias/complementarias" para detectar reformas o derogaciones. Truco práctico: en InfoLEG el texto consolidado vive en archivos cuyo nombre termina en `texact.htm`, mientras que la ficha por defecto suele mostrar el original — si la página que abriste dice "TEXTO ORIGINAL", **no la uses**: buscá la versión actualizada o cruzá con otra fuente oficial.
 - **SAIJ** — saij.gob.ar — legislación nacional y provincial, jurisprudencia y doctrina, todo gratuito.
 - **Boletín Oficial** — boletinoficial.gob.ar — donde las normas nacionales se publican y entran en vigencia. Cada provincia tiene su propio boletín oficial.
 - **argentina.gob.ar/normativa** — buscador estatal de normas.
 - **Derecho Fácil** — argentina.gob.ar/justicia/derechofacil — leyes explicadas en lenguaje llano por el Estado. Útil como material para pasarle a un cliente, no como fuente de trabajo.
+
+## Calendarios: feriados, asuetos y ferias
+
+Ningún cómputo de plazos cierra sin esto, y es la fuente que más se olvida:
+
+- **Feriados nacionales**: el calendario oficial se publica en argentina.gob.ar (buscá "feriados" + el año; las rutas cambian de un año a otro, así que confirmá que estás mirando el año correcto). Los feriados y días no laborables se fijan por ley y por decreto, así que ante la duda, Boletín Oficial.
+- **Asuetos administrativos**: ARCA y los fiscos locales dictan asuetos por resolución, que corren los vencimientos. Se buscan en el sitio del organismo.
+- **Ferias judiciales**: enero y la de invierno, más las que disponga cada jurisdicción por acordada. **Afectan plazos judiciales, no administrativos** — confundirlas es un error clásico y caro.
+- Los **feriados provinciales y locales** pueden afectar plazos ante tribunales y organismos de esa jurisdicción.
 
 ## Jurisprudencia (fallos)
 

@@ -1,5 +1,18 @@
 # Changelog
 
+## v1.1.0 — 2026-08-01
+
+Ajustes salidos de dos pruebas del flujo (alta inicial y caso tributario con plazo corriendo).
+
+- **Instalación en un paso**: el README trae un prompt listo para pegar en Claude Code, que instala la skill sola (clona el repo o baja el ZIP según haya git). Se mantienen la copia manual y `git clone` como alternativas.
+- **Domicilio fiscal electrónico**: se incorporó la regla de perfeccionamiento de la notificación (RG 4280/2018) — apertura del documento o cero horas del lunes inmediato posterior —, de la que depende todo cómputo tributario nacional.
+- **Plazos judiciales vs. administrativos**: separados explícitamente en el modo 5. La feria judicial no corre en sede administrativa, pero sí los feriados nacionales y los asuetos del organismo.
+- Nueva sección de **calendarios** en `fuentes.md` (feriados, asuetos, ferias) y advertencia sobre los textos "TEXTO ORIGINAL" de InfoLEG.
+- **Esqueleto completo del descargo del art. 17** de la Ley 11.683 en `redaccion-escritos.md`, más acreditación de representación ante ARCA.
+- Tributario: la prórroga de la vista tratada como jugada temprana, advertencia sobre el **sumario instruido junto con la vista**, y regla de cómputo de la prescripción (desde el 1 de enero siguiente al vencimiento).
+- **Triage de verificación**: el doble chequeo se aplica a lo que sostiene la conclusión; lo no verificado se declara siempre.
+- **Urgencia con datos faltantes**: se responde con escenarios y se pide el dato, en lugar de esperar.
+
 ## v1.0.0 — 2026-08-01
 
 Reorientación completa: de orientación jurídica para público general a **herramienta de trabajo para profesional matriculado**.

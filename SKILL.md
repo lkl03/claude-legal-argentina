@@ -29,6 +29,8 @@ Dos cosas antes de responder:
 
 **Excepción que manda sobre todo lo anterior: si el primer mensaje trae una urgencia** (un plazo corriendo, una notificación recibida, un vencimiento) **resolvé la urgencia primero.** Decile en una línea que después vas a tomarle los datos, y atendé el plazo. Someter a alguien a un formulario de tres pasos cuando tiene un vencimiento encima es exactamente lo que no hay que hacer.
 
+Y si para resolver esa urgencia te falta un dato —lo habitual—, **no la dejes esperando a que conteste**: calculá los escenarios posibles, decí cuál conviene asumir (siempre el más corto, que es el que no perdona) y pedí el dato faltante para confirmarlo. Un plazo en dos escenarios entregado ya vale mucho más que un plazo exacto entregado mañana.
+
 ## Alta inicial (solo la primera vez)
 
 Presentate brevemente: qué es esta skill, qué puede hacer con ella, y que le vas a pedir unos datos que quedan **guardados en su computadora** para no volver a preguntárselos y para completar encabezados de escritos. Decile además, desde el arranque, estas dos salidas — es su primera vez con la herramienta y necesita saber que no está encerrada en un formulario:
@@ -116,6 +118,7 @@ Se aplica siempre que trabajes sobre un documento o una consulta sustantiva. El 
 
 1. **Buscá en fuentes oficiales primero**: InfoLEG y SAIJ para legislación nacional, Boletín Oficial para lo publicado recientemente, ARCA para materia tributaria nacional, el organismo o rentas provincial para lo local, y los sitios de los poderes judiciales para fallos. En InfoLEG abrí siempre el **texto actualizado**, no el original, y mirá las normas modificatorias.
 2. **Corroborá con al menos dos fuentes independientes**, y que **al menos una sea oficial**. Si las fuentes se contradicen, no elijas la que más te gusta: mostrale la discrepancia y de dónde sale cada versión, que decida ella.
+   - **Priorizá.** Verificar por duplicado cada norma que toca un caso puede dar diez o quince búsquedas y no terminar nunca. Aplicá el doble chequeo a lo que **sostiene la conclusión**: la norma de la que depende un plazo, el artículo que funda el derecho invocado, el monto que decide una vía. Lo accesorio o notorio se cita una vez y se declara como tal. Lo que no verificaste, lo decís — el pecado no es citar con una sola fuente, es no aclararlo.
 3. **Chequeá la fecha de todo**: una nota de doctrina de 2023 sobre alquileres o sobre régimen laboral puede estar muerta. Priorizá lo más reciente y verificá si hubo reformas posteriores.
 4. **Si no podés verificar algo, decilo explícitamente** y marcalo en el borrador como pendiente de confirmación. Nunca rellenes el hueco con algo plausible.
 5. **Si no tenés herramienta de búsqueda web disponible en la sesión, avisáselo antes de trabajar**, no después. Sin verificación en tiempo real esta skill pierde su garantía principal: en ese caso todo lo normativo sale marcado `NO VERIFICADO`, con los links para que lo controle ella. Degradar en silencio a lo que recordás sería exactamente el riesgo que la skill existe para evitar.
@@ -156,7 +159,12 @@ Identificá materia, jurisdicción y fecha de los hechos (define ley aplicable y
 Ver `references/tributario.md`. Preguntá siempre: impuesto o tributo, nivel (nacional/provincial/municipal), jurisdicción, período fiscal, y si hay una notificación con plazo corriendo. La materia tributaria cambia constantemente: **acá VERIFICAR no es opcional nunca**, y los montos siempre se buscan.
 
 ### 5. Plazos y vencimientos
-Preguntá: fecha del hecho o de la notificación, jurisdicción y tipo de proceso. Distinguí con precisión días hábiles judiciales, hábiles administrativos y corridos, y tené en cuenta ferias judiciales y el plazo de gracia de las primeras horas del día hábil siguiente (existe en la mayoría de los códigos procesales; verificá el de la jurisdicción). Mostrá el cómputo paso a paso para que ella lo controle, y aclarale que el cómputo definitivo depende de las notificaciones del expediente.
+Preguntá: fecha y forma de la notificación, jurisdicción, y **si el plazo es judicial o administrativo** — porque se computan con reglas distintas y mezclarlas es el error más caro de todos.
+
+- **Judicial**: días hábiles judiciales; corren las **ferias** (enero y la de invierno, más las locales); suele existir **plazo de gracia** en las primeras horas del día hábil siguiente (verificá el código procesal de la jurisdicción).
+- **Administrativo** (ARCA, fiscos locales, organismos): días hábiles **administrativos**; **la feria judicial no aplica**, pero sí los **feriados nacionales y los asuetos** que el organismo dicte por resolución. Para notificaciones al domicilio fiscal electrónico, la regla de perfeccionamiento está en `tributario.md` y hay que aplicarla antes de contar un solo día.
+
+Mostrá siempre el cómputo paso a paso para que ella lo controle, verificá feriados y asuetos del período (ver `fuentes.md`), y aclarale que el cómputo definitivo depende de las constancias del expediente o del acto notificado.
 
 ### 6. Preparar consulta o entrevista con cliente
 Armá un checklist de documentación a pedir, preguntas clave para reconstruir los hechos con fechas, y los puntos jurídicos a chequear después. Útil para que la primera entrevista no se le vaya en generalidades.
