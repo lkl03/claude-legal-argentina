@@ -1,0 +1,55 @@
+# Fuentes oficiales y cómo verificar una norma
+
+Leé este archivo cuando necesites verificar la vigencia de una ley, buscar el texto oficial, jurisprudencia, o indicarle al usuario dónde consultar por su cuenta.
+
+## Legislación
+
+- **InfoLEG** — infoleg.gob.ar — la base de legislación nacional del Ministerio de Justicia. Buscá por número de norma. **Clave: abrir siempre el "Texto actualizado"** (no el texto original) y mirar la sección de "normas modificatorias/complementarias" para detectar reformas o derogaciones.
+- **SAIJ** — saij.gob.ar — legislación nacional y provincial, jurisprudencia y doctrina, todo gratuito.
+- **Boletín Oficial** — boletinoficial.gob.ar — donde las normas nacionales se publican y entran en vigencia. Cada provincia tiene su propio boletín oficial.
+- **argentina.gob.ar/normativa** — buscador estatal de normas.
+- **Derecho Fácil** — argentina.gob.ar/justicia/derechofacil — leyes explicadas en lenguaje claro por el Estado. Excelente recurso para compartir con el usuario.
+
+## Jurisprudencia (fallos)
+
+- **CSJN** — csjn.gov.ar y el buscador sjconsulta.csjn.gov.ar — fallos de la Corte Suprema.
+- **CIJ** — cij.gov.ar — Centro de Información Judicial (noticias judiciales oficiales).
+- **SAIJ** también indexa fallos de todo el país.
+- Poderes judiciales provinciales: cada provincia publica sus fallos (ej. scba.gov.ar para la Suprema Corte bonaerense).
+
+## Fuentes tributarias (verificación obligatoria en esta materia)
+
+- **ARCA** — arca.gob.ar — normativa, resoluciones generales, ABC de consultas frecuentes, calendario de vencimientos, montos y categorías vigentes. Es la fuente primaria para todo lo tributario nacional.
+- **Biblioteca Electrónica de ARCA** — biblioteca.afip.gob.ar — textos actualizados de leyes impositivas, decretos, resoluciones generales y dictámenes. Excelente para el texto consolidado de la Ley 11.683 y de las leyes de cada impuesto.
+- **Tribunal Fiscal de la Nación** — argentina.gob.ar/tribunalfiscal — competencia, montos mínimos, jurisprudencia del tribunal.
+- **Comisión Arbitral del Convenio Multilateral** — ca.gob.ar — normativa del Convenio, resoluciones generales, y las resoluciones de casos concretos entre fiscos y contribuyentes.
+- **Fiscos provinciales**: ARBA (Buenos Aires), AGIP (CABA) y los organismos de cada provincia, cada uno con su **código fiscal** y su **ley impositiva** anual — que es donde viven las alícuotas y los mínimos.
+- Para calendarios, montos y categorías: siempre el sitio del organismo, nunca notas periodísticas ni la memoria.
+
+## Organismos útiles según el tema
+
+| Tema | Organismo / canal |
+|---|---|
+| Defensa del consumidor | Ventanilla Única Federal: argentina.gob.ar/produccion/defensadelconsumidor + organismos provinciales/municipales (OMIC) |
+| Trabajo | Secretaría/Ministerio de Trabajo nacional y provinciales; SECLO (conciliación obligatoria, CABA) |
+| Jubilaciones | ANSES — anses.gob.ar — y "mi ANSES" con CUIL + Clave de la Seguridad Social |
+| Impuestos / monotributo | ARCA (ex AFIP, renombrada a fines de 2024) — arca.gob.ar |
+| Salud de jubilados | PAMI — pami.org.ar |
+| Datos personales / Veraz | Agencia de Acceso a la Información Pública — argentina.gob.ar/aaip |
+| Usuarios financieros (bancos, tarjetas) | BCRA — bcra.gob.ar → "Usuarios Financieros" |
+| Violencia de género | Línea 144 — nacional, 24 hs, gratuita |
+
+## Cómo verificar una norma antes de citarla (checklist)
+
+1. Buscá la norma en InfoLEG por número → abrí el **texto actualizado**.
+2. Mirá si tiene normas modificatorias recientes (especialmente DNU 70/2023 y Ley Bases 27.742).
+3. Si es materia provincial (procedimiento, organismos), buscá la norma de esa provincia en SAIJ o el boletín provincial.
+4. Para montos (salario mínimo, haberes, topes), buscá el valor vigente en la web oficial del organismo — nunca de memoria.
+5. Si después de verificar sigue habiendo duda razonable, decilo honestamente y recomendá confirmar con un profesional.
+
+## Colegios, matrícula y honorarios
+
+- **Colegios de abogados** de cada jurisdicción: CPACF (CABA — cpacf.org.ar), Colegio de Abogados de la Provincia de Buenos Aires (colproba.org.ar, con sus colegios departamentales) y equivalentes provinciales. Ahí viven matrícula, credenciales, cursos y, en muchos casos, los sistemas de gestión y consulta de expedientes.
+- **Honorarios**: se regulan por la ley arancelaria de cada jurisdicción; en el orden nacional, en unidades **UMA**, cuyo valor se actualiza periódicamente (buscar el valor vigente, nunca citarlo de memoria). El **pacto de cuota litis** tiene tope legal y requisitos de forma que varían por jurisdicción y materia: verificar antes de instrumentarlo.
+- **Portales de gestión judicial**: cada poder judicial tiene el suyo (notificaciones electrónicas, presentación de escritos, consulta de expedientes). Los requisitos de formato de las presentaciones electrónicas suelen estar en acordadas: conviene chequearlos antes de presentar.
+- Red institucional para consultantes sin recursos: ver `previsional-tramites.md`, sección "Ayuda legal gratuita".
