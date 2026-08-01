@@ -35,26 +35,33 @@ No hace falta nada más: la skill no usa programas adicionales ni instala depend
 
 ### Instalar la skill
 
-**Opción fácil (sin git):**
+**La forma más simple: que Claude Code la instale solo.** Abrí Claude Code y pegale este mensaje tal cual:
+
+```text
+Instalá la skill de Claude Code que está en https://github.com/lkl03/claude-legal-argentina
+dentro de mi carpeta de skills personales, en ~/.claude/skills/legal-argentina
+(en Windows: %USERPROFILE%\.claude\skills\legal-argentina).
+
+Si tengo git instalado, cloná el repositorio ahí. Si no tengo git, descargá el ZIP del
+branch main y extraelo en esa ruta, sin la carpeta contenedora que agrega GitHub.
+La carpeta final tiene que quedar con SKILL.md directamente adentro, más la carpeta references/.
+Creá las carpetas que falten y confirmame al final que quedó bien instalada.
+```
+
+Claude Code se encarga del resto. Cuando termine, escribí `/legal-argentina` para empezar. Si no aparece, cerrá y volvé a abrir Claude Code.
+
+**Alternativa manual, sin depender de Claude:**
 
 1. En esta página, botón verde **Code → Download ZIP**.
-2. Descomprimí el ZIP. Vas a obtener una carpeta llamada `claude-legal-argentina-main`: **renombrala a `legal-argentina`**.
-3. Abrí el Explorador de Windows, pegá esto en la barra de dirección de arriba y dale Enter:
-   ```
-   %USERPROFILE%\.claude\skills
-   ```
-   Si te dice que no existe, creá las carpetas `.claude` y adentro `skills`.
-4. Movés ahí la carpeta `legal-argentina`. El resultado final tiene que ser:
-   `C:\Users\TU-USUARIO\.claude\skills\legal-argentina\SKILL.md`
-5. Cerrá y volvé a abrir Claude Code.
+2. Descomprimí el ZIP. Vas a obtener una carpeta `claude-legal-argentina-main`: **renombrala a `legal-argentina`**.
+3. En el Explorador de Windows, pegá `%USERPROFILE%\.claude\skills` en la barra de dirección y dale Enter (si no existe, creá `.claude` y adentro `skills`).
+4. Movés ahí la carpeta. Tiene que quedar: `C:\Users\TU-USUARIO\.claude\skills\legal-argentina\SKILL.md`
 
-**Con git:**
+**Con git, en una línea** (en Mac o Linux la ruta es la misma):
 
 ```bash
 git clone https://github.com/lkl03/claude-legal-argentina ~/.claude/skills/legal-argentina
 ```
-
-En Mac o Linux la ruta es la misma: `~/.claude/skills/legal-argentina`.
 
 ## Primera vez que la usás
 
